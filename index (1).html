@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Français na Nahumu Chihonelo — Jifunze Kifaransa kwa Kiswahili</title>
+  <meta name="description" content="Jifunze Kifaransa kwa lugha ya Kiswahili pamoja na Nahumu Chihonelo. Salamu, mazungumzo ya kila siku, namba, sarufi rahisi, matamshi ya sauti, na majaribio." />
+  <meta name="keywords" content="Nahumu Chihonelo, jifunze Kifaransa kwa Kiswahili, Kifaransa, sarufi ya Kifaransa, salamu za Kifaransa, mazoezi ya Kifaransa" />
+  <meta name="author" content="Nahumu Chihonelo" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:title" content="Français na Nahumu Chihonelo — Jifunze Kifaransa kwa Kiswahili" />
+  <meta property="og:description" content="Tovuti ya kujifunza Kifaransa kwa Kiswahili yenye kadi za misemo, matamshi ya sauti, sarufi rahisi, na jaribio." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --blue: #1d4ed8;
+      --blue-dark: #1e3a8a;
+      --plum: #6d4c7d;
+      --plum-soft: #f3edf7;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --green: #15803d;
+      --green-soft: #dcfce7;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      padding-bottom: 48px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      background: linear-gradient(135deg, var(--blue-dark), var(--plum));
+      color: #fff;
+      padding: 28px 0 34px;
+      box-shadow: 0 6px 24px rgba(15, 23, 42, 0.12);
+    }
+
+    .hero {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .hero-text {
+      flex: 1 1 340px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      line-height: 1.2;
+      margin-bottom: 8px;
+    }
+
+    .hero-sub {
+      color: #e2e8f0;
+      font-size: 0.98rem;
+      max-width: 560px;
+    }
+
+    .teacher-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 12px 16px;
+      border-radius: 16px;
+    }
+
+    .teacher-photo {
+      width: 74px;
+      height: 74px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top center;
+      border: 3px solid #fff;
+      background: #334155;
+      flex-shrink: 0;
+    }
+
+    .teacher-name {
+      font-weight: 700;
+      font-size: 1rem;
+    }
+
+    .teacher-role {
+      font-size: 0.83rem;
+      color: #e2e8f0;
+    }
+
+    .xp-panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-top: -18px;
+      box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+    }
+
+    .xp-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .xp-pill {
+      background: var(--plum-soft);
+      color: var(--plum);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+
+    .progress-track {
+      height: 10px;
+      background: #e2e8f0;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--blue), var(--plum));
+      transition: width 0.3s ease;
+    }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 20px 0 14px;
+      align-items: center;
+    }
+
+    .search-input {
+      flex: 1 1 240px;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      font-size: 0.95rem;
+      background: var(--card);
+      color: var(--text);
+    }
+
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn.active {
+      background: var(--blue);
+      color: #fff;
+      border-color: var(--blue);
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(275px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
+    }
+
+    .card.learned {
+      border-color: #86efac;
+      background: #f0fdf4;
+    }
+
+    .french-phrase {
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--blue-dark);
+    }
+
+    .phonetic {
+      font-size: 0.88rem;
+      color: var(--plum);
+      font-style: italic;
+      margin-top: 2px;
+    }
+
+    .swahili-meaning {
+      font-size: 1rem;
+      font-weight: 600;
+      margin-top: 8px;
+    }
+
+    .tip {
+      font-size: 0.85rem;
+      color: var(--muted);
+      background: #f8fafc;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border-left: 3px solid var(--plum);
+    }
+
+    .card-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    button.action-btn {
+      flex: 1;
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    button.listen-btn {
+      background: var(--plum-soft);
+      color: var(--plum);
+      border-color: #ddd6fe;
+    }
+
+    button.done-btn.active {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: #86efac;
+    }
+
+    .quiz-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 20px;
+      margin-top: 24px;
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: 10px;
+      margin: 14px 0;
+    }
+
+    .option-btn {
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+      color: var(--text);
+      font-size: 0.95rem;
+      cursor: pointer;
+    }
+
+    .option-btn.correct {
+      background: var(--green-soft);
+      border-color: #22c55e;
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .option-btn.wrong {
+      background: #fee2e2;
+      border-color: #ef4444;
+      color: #b91c1c;
+    }
+
+    .feedback {
+      margin-top: 10px;
+      font-size: 0.92rem;
+      color: var(--text);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 36px;
+      padding: 0 16px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container hero">
+      <div class="hero-text">
+        <span class="badge">Kifaransa kwa Kiswahili • Darasa la Mtandaoni</span>
+        <h1>Français na Nahumu Chihonelo</h1>
+        <p class="hero-sub">Jifunze misemo, matamshi ya sauti, sarufi rahisi, na majaribio ya Kifaransa kwa maelezo ya Kiswahili.</p>
+      </div>
+      <div class="teacher-box">
+        <img src="nahumu.jpg" alt="Nahumu Chihonelo" class="teacher-photo" />
+        <div>
+          <div class="teacher-name">Nahumu Chihonelo</div>
+          <div class="teacher-role">Mwalimu wa Kifaransa</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="xp-panel" aria-label="Maendeleo ya kujifunza">
+      <div class="xp-top">
+        <span id="progress-label">Umejifunza 0 kati ya 0</span>
+        <span class="xp-pill" id="xp-label">0 XP</span>
+      </div>
+      <div class="progress-track">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+    </section>
+
+    <div class="controls-bar">
+      <input type="search" id="search-input" class="search-input" placeholder="Tafuta neno la Kifaransa au Kiswahili..." />
+    </div>
+
+    <nav class="tabs" id="category-tabs" aria-label="Mada za masomo"></nav>
+
+    <section class="grid" id="cards-grid" aria-label="Kadi za masomo"></section>
+
+    <section class="quiz-box" aria-label="Jaribio la Kifaransa">
+      <h2>Jaribio la Haraka</h2>
+      <p id="quiz-question" style="margin-top: 8px; font-weight: 600;"></p>
+      <div class="quiz-options" id="quiz-options"></div>
+      <div class="feedback" id="quiz-feedback"></div>
+      <button type="button" class="action-btn listen-btn" id="next-quiz-btn" style="margin-top: 12px; max-width: 220px;">Swali Linalofuata</button>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 Nahumu Chihonelo. Haki zote zimehifadhiwa.
+  </footer>
+
+  <script>
+    const categories = [
+      {
+        id: "salam",
+        name: "Salamu & Misingi",
+        items: [
+          { fr: "Bonjour", ph: "bon-zhoor", sw: "Habari ya asubuhi / Hujambo", tip: "Hutumiwa mchana na asubuhi kwa heshima." },
+          { fr: "Bonsoir", ph: "bon-swahr", sw: "Habari ya jioni", tip: "Hutumiwa kuanzia jioni unapoingia au kusalimia." },
+          { fr: "Bonne nuit", ph: "bun nwee", sw: "Usiku mwema", tip: "Hutumiwa unapoenda kulala au kuagana usiku." },
+          { fr: "Salut", ph: "sa-loo", sw: "Mambo / Hujambo (kirafiki)", tip: "Kwa marafiki au watu wa rika lako." },
+          { fr: "Comment ça va ?", ph: "ko-mon sa va", sw: "Habari yako / Unaendeleaje?", tip: "Njia ya kawaida ya kuuliza hali." },
+          { fr: "Enchanté(e)", ph: "on-shon-tay", sw: "Nimefurahi kukufahamu", tip: "Hutumiwa mnapokutana kwa mara ya kwanza." }
+        ]
+      },
+      {
+        id: "kila-siku",
+        name: "Mazungumzo ya Kila Siku",
+        items: [
+          { fr: "Merci beaucoup", ph: "mer-see boh-koo", sw: "Asante sana", tip: "Asante iliyokolea zaidi." },
+          { fr: "S'il te plaît", ph: "seel tuh pleh", sw: "Tafadhali (kwa rafiki)", tip: "Kwa mtu mmoja unayemzoea." },
+          { fr: "S'il vous plaît", ph: "seel voo pleh", sw: "Tafadhali (kwa heshima / wengi)", tip: "Kwa mwalimu, mgeni, au kikundi." },
+          { fr: "Je ne comprends pas", ph: "zhuh nuh kom-pron pah", sw: "Sielewi", tip: "Muhimu sana unapojifunza lugha mpya." },
+          { fr: "Parlez-vous swahili ?", ph: "par-lay voo swa-hee-lee", sw: "Je, unazungumza Kiswahili?", tip: "Unaweza kubadili neno mwishoni." },
+          { fr: "À bientôt", ph: "ah byon-toh", sw: "Tutaonana hivi karibuni", tip: "Kuagana ukitarajia kuonana tena." }
+        ]
+      },
+      {
+        id: "namba",
+        name: "Namba, Siku & Miezi",
+        items: [
+          { fr: "Un, deux, trois", ph: "uhn, duh, trwah", sw: "Moja, mbili, tatu", tip: "Namba tatu za mwanzo." },
+          { fr: "Quatre, cinq", ph: "kat-ruh, sank", sw: "Nne, tano", tip: "Zingatia matamshi ya 'cinq'." },
+          { fr: "Six, sept, huit, neuf, dix", ph: "sees, set, weet, nuhf, dees", sw: "Sita, saba, nane, tisa, kumi", tip: "Fanya mazoezi ya sauti za mwisho." },
+          { fr: "Lundi", ph: "luhn-dee", sw: "Jumatatu", tip: "Siku ya kwanza ya wiki katika kalenda ya Kifaransa." },
+          { fr: "Vendredi", ph: "von-druh-dee", sw: "Ijumaa", tip: "Siku ya tano ya wiki." },
+          { fr: "Dimanche", ph: "dee-monsh", sw: "Jumapili", tip: "Siku ya mwisho ya wiki." }
+        ]
+      },
+      {
+        id: "sarufi",
+        name: "Sarufi Rahisi",
+        items: [
+          { fr: "Je suis étudiant(e)", ph: "zhuh swee ay-too-dyon", sw: "Mimi ni mwanafunzi", tip: "Kutoka kitenzi 'être' (kuwa)." },
+          { fr: "Tu es prêt(e) ?", ph: "too eh preh", sw: "Je, uko tayari?", tip: "Matumizi ya 'tu es'." },
+          { fr: "Nous avons du temps", ph: "noo-zah-von doo ton", sw: "Tuna muda", tip: "Kutoka kitenzi 'avoir' (kuwa na)." },
+          { fr: "Je vais à l'école", ph: "zhuh veh ah lay-kol", sw: "Ninaenda shuleni", tip: "Kutoka kitenzi 'aller' (kwenda)." }
+        ]
+      }
+    ];
+
+    const quizBank = [
+      {
+        q: "Neno 'Bonjour' linamaanisha nini kwa Kiswahili?",
+        options: ["Habari ya asubuhi / Hujambo", "Usiku mwema", "Tutaonana kesho", "Sielewi"],
+        answer: 0,
+        why: "'Bonjour' hutumiwa kusalimia asubuhi au mchana."
+      },
+      {
+        q: "Utasemaje 'Sielewi' kwa Kifaransa?",
+        options: ["Merci beaucoup", "Je ne comprends pas", "Bonne nuit", "À bientôt"],
+        answer: 1,
+        why: "'Je ne comprends pas' ndiyo kauli sahihi ya kusema huelewi."
+      },
+      {
+        q: "Kitenzi 'Je vais à l'école' kinamaanisha nini?",
+        options: ["Nina njaa", "Ninaenda shuleni", "Ninakushukuru", "Nimefika"],
+        answer: 1,
+        why: "'Je vais' hutokana na kitenzi 'aller' (kwenda)."
+      }
+    ];
+
+    let activeCategory = categories[0].id;
+    let learnedSet = new Set(JSON.parse(localStorage.getItem("nahumu_fr_learned") || "[]"));
+    let xp = Number(localStorage.getItem("nahumu_fr_xp") || "0");
+    let quizIndex = 0;
+
+    function getAllItems() {
+      return categories.flatMap(c => c.items);
+    }
+
+    function saveState() {
+      localStorage.setItem("nahumu_fr_learned", JSON.stringify([...learnedSet]));
+      localStorage.setItem("nahumu_fr_xp", String(xp));
+    }
+
+    function speakFrench(text) {
+      if (!("speechSynthesis" in window)) return;
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = "fr-FR";
+      utter.rate = 0.92;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function updateProgress() {
+      const total = getAllItems().length;
+      const done = learnedSet.size;
+      const pct = total ? Math.round((done / total) * 100) : 0;
+      document.getElementById("progress-label").textContent = `Umejifunza ${done} kati ya ${total}`;
+      document.getElementById("xp-label").textContent = `${xp} XP`;
+      document.getElementById("progress-fill").style.width = `${pct}%`;
+    }
+
+    function renderTabs() {
+      const tabsEl = document.getElementById("category-tabs");
+      tabsEl.innerHTML = "";
+      categories.forEach(cat => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = `tab-btn ${cat.id === activeCategory ? "active" : ""}`;
+        btn.textContent = cat.name;
+        btn.addEventListener("click", () => {
+          activeCategory = cat.id;
+          renderTabs();
+          renderCards();
+        });
+        tabsEl.appendChild(btn);
+      });
+    }
+
+    function renderCards() {
+      const query = document.getElementById("search-input").value.trim().toLowerCase();
+      const grid = document.getElementById("cards-grid");
+      grid.innerHTML = "";
+
+      const sourceItems = query
+        ? getAllItems().filter(item =>
+            item.fr.toLowerCase().includes(query) ||
+            item.sw.toLowerCase().includes(query) ||
+            item.ph.toLowerCase().includes(query)
+          )
+        : (categories.find(c => c.id === activeCategory)?.items || []);
+
+      if (!sourceItems.length) {
+        grid.innerHTML = `<p style="color: var(--muted);">Hakuna matokeo yaliyopatikana kwa utafutaji huo.</p>`;
+        return;
+      }
+
+      sourceItems.forEach(item => {
+        const isDone = learnedSet.has(item.fr);
+        const card = document.createElement("article");
+        card.className = `card ${isDone ? "learned" : ""}`;
+        card.innerHTML = `
+          <div>
+            <div class="french-phrase">${item.fr}</div>
+            <div class="phonetic">[${item.ph}]</div>
+            <div class="swahili-meaning">${item.sw}</div>
+          </div>
+          <div class="tip">${item.tip}</div>
+          <div class="card-actions">
+            <button type="button" class="action-btn listen-btn">Sikiliza</button>
+            <button type="button" class="action-btn done-btn ${isDone ? "active" : ""}">
+              ${isDone ? "✓ Umejifunza" : "Nimejifunza (+15 XP)"}
+            </button>
+          </div>
+        `;
+
+        card.querySelector(".listen-btn").addEventListener("click", () => speakFrench(item.fr));
+        card.querySelector(".done-btn").addEventListener("click", () => {
+          if (learnedSet.has(item.fr)) {
+            learnedSet.delete(item.fr);
+            xp = Math.max(0, xp - 15);
+          } else {
+            learnedSet.add(item.fr);
+            xp += 15;
+          }
+          saveState();
+          updateProgress();
+          renderCards();
+        });
+
+        grid.appendChild(card);
+      });
+    }
+
+    function renderQuiz() {
+      const item = quizBank[quizIndex % quizBank.length];
+      document.getElementById("quiz-question").textContent = item.q;
+      document.getElementById("quiz-feedback").textContent = "";
+      const optionsEl = document.getElementById("quiz-options");
+      optionsEl.innerHTML = "";
+
+      item.options.forEach((opt, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "option-btn";
+        btn.textContent = opt;
+        btn.addEventListener("click", () => {
+          optionsEl.querySelectorAll("button").forEach(b => (b.disabled = true));
+          if (idx === item.answer) {
+            btn.classList.add("correct");
+            xp += 10;
+            saveState();
+            updateProgress();
+            document.getElementById("quiz-feedback").textContent = `Sahihi! (+10 XP) — ${item.why}`;
+          } else {
+            btn.classList.add("wrong");
+            optionsEl.children[item.answer].classList.add("correct");
+            document.getElementById("quiz-feedback").textContent = `Si sahihi — ${item.why}`;
+          }
+        });
+        optionsEl.appendChild(btn);
+      });
+    }
+
+    document.getElementById("search-input").addEventListener("input", renderCards);
+    document.getElementById("next-quiz-btn").addEventListener("click", () => {
+      quizIndex += 1;
+      renderQuiz();
+    });
+
+    renderTabs();
+    renderCards();
+    renderQuiz();
+    updateProgress();
+  </script>
+</body>
+</html>
